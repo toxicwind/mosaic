@@ -1,0 +1,10 @@
+# mosaic pen — kitchen-sink gitignore: products are standalone repos
+*
+!.gitignore
+!README.md
+!LICENSE
+!AGENTS.md
+!bin/
+!bin/**
+!docs/
+!docs/**
