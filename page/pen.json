@@ -1,0 +1,17 @@
+{
+  "id": "mosaic",
+  "name": "mosaic",
+  "hex": "#818cf8",
+  "status": "active",
+  "summary": "Presentation plane: daemon status pages, license pages, and aesthetic surfaces.",
+  "products": [
+    "daemon-page",
+    "license-page",
+    "mosaic-mcp"
+  ],
+  "agents": [],
+  "domains": [
+    "https://linktree.mildlyawesome.com/",
+    "https://mildlyawesome.com/"
+  ]
+}

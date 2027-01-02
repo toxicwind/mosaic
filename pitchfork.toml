@@ -1,2 +1,15 @@
 # mosaic pitchfork.toml - auto-generated
 # All daemons for mosaic products
+
+[daemons.mosaic-mcp]
+run = "exec bun run /home/toxic/pens/mosaic/product/mosaic-mcp/mcp/server.ts"
+auto = ["start"]
+watch = ["/home/toxic/pens/mosaic/product/mosaic-mcp/mcp/*.ts"]
+descr = "mosaic-mcp (absorbed flotilla) Pixel surface/vision MCP (:25245)"
+dir = "/home/toxic/pens/mosaic/product/mosaic-mcp"
+mise = false
+retry = true
+port = 25245
+ready_http = "http://127.0.0.1:25245/health"
+health_http = { url = "http://127.0.0.1:25245/health", status = [200], interval = "30s", timeout = "10s", retries = 3 }
+boot_start = true
